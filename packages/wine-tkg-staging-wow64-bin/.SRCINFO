@@ -1,5 +1,5 @@
 pkgbase = wine-tkg-staging-wow64-bin
-	pkgver = 11.9
+	pkgver = 11.10
 	pkgrel = 1
 	pkgdesc = A compatibility layer for running Windows programs (WOW64 with TkG-Staging patches)
 	url = https://github.com/Kron4ek/Wine-Builds
@@ -86,7 +86,7 @@ pkgbase = wine-tkg-staging-wow64-bin
 	license = LGPL-2.1-or-later
 	maintainer = Victor Itkin <635926+vitkin@users.noreply.github.com>
 	repology = project: wine-tkg-staging-wow64-bin
-	source = https://github.com/Kron4ek/Wine-Builds/releases/download/11.9/wine-11.9-staging-tkg-amd64-wow64.tar.xz
-	sha256sums = df996366429d7a3329543b3abd27083d2c64adbb3cb915b9d4b3db86a1a322fd
+	source = https://github.com/Kron4ek/Wine-Builds/releases/download/11.10/wine-11.10-staging-tkg-amd64-wow64.tar.xz
+	sha256sums = 5355cff72783e30f96e3e47aef440b0408a7bf550e53a00c8df139186f37ea25
 
 pkgname = wine-tkg-staging-wow64-bin
