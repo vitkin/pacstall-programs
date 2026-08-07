@@ -12,13 +12,13 @@ pkgbase = betterbird-bin
 	repology = project: betterbird
 	source = https://www.betterbird.eu/downloads/LinuxArchive/betterbird-140.13.0esr-bb25.en-US.linux-x86_64.tar.xz
 	source = eu.betterbird.Betterbird.desktop
-	sha256sums = d346c0c6c4f8dcde204f97f2d780d685530b9163d864bccd5c149456394ba1c0
+	sha256sums = 0a125624a4bbcbc371166541b59b43fb245ce63331a341cdec069699497b46e0
 	sha256sums = bce809385dc48951ca6309776ed8fe5213ebbce301a790349172a799d8987151
 
 pkgname = betterbird-bin
 ---
 pkgbase = wine-tkg-staging-wow64-bin
-	pkgver = 11.13
+	pkgver = 11.14
 	pkgrel = 1
 	pkgdesc = A compatibility layer for running Windows programs (WOW64 with TkG-Staging patches)
 	url = https://github.com/Kron4ek/Wine-Builds
@@ -105,7 +105,7 @@ pkgbase = wine-tkg-staging-wow64-bin
 	license = LGPL-2.1-or-later
 	maintainer = Victor Itkin <635926+vitkin@users.noreply.github.com>
 	repology = project: wine-tkg-staging-wow64-bin
-	source = https://github.com/Kron4ek/Wine-Builds/releases/download/11.13/wine-11.13-staging-tkg-amd64-wow64.tar.xz
-	sha256sums = 37229817d0c283e8e3452882de55450aa66dd3e4e29c52539548d027f60afda2
+	source = https://github.com/Kron4ek/Wine-Builds/releases/download/11.14/wine-11.14-staging-tkg-amd64-wow64.tar.xz
+	sha256sums = a83548e2c3cafc2a326c78aab4aba21fd1da960cebbe9570c72fd880d1d9ad3b
 
 pkgname = wine-tkg-staging-wow64-bin
