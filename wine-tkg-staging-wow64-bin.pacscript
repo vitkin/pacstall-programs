@@ -2,7 +2,7 @@
 # shellcheck disable=SC2148
 
 pkgname="wine-tkg-staging-wow64-bin"
-pkgver="11.19"
+pkgver="11.20"
 pkgrel="1"
 pkgdesc="A compatibility layer for running Windows programs (WOW64 with TkG-Staging patches)"
 maintainer="Victor Itkin <635926+vitkin@users.noreply.github.com>"
@@ -104,7 +104,7 @@ replaces=(
 
 source=("https://github.com/Kron4ek/Wine-Builds/releases/download/${pkgver}/wine-${pkgver}-staging-tkg-amd64-wow64.tar.xz")
 
-sha256sums=('c6a67b5c4629a72a340d6507e4ab5250ffd96eecb924ecfe4806e8f559160944')
+sha256sums=('fac3cabfb094b109f45ca6ee16eda43621b843c283243ea7e011dda581468744')
 
 package() {
 
