@@ -1,0 +1,34 @@
+name: Auto-Update scrcpy
+
+on:
+  schedule:
+    - cron: '0 4 * * *'
+  workflow_dispatch:
+
+jobs:
+  update-package:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Update package recipe
+        run: ./update-package.sh latest
+
+      - name: Commit and push changes
+        run: |
+          if git diff --quiet -- scrcpy.pacscript .SRCINFO; then
+            echo "No package updates detected."
+            exit 0
+          fi
+
+          git config user.name "GitHub Actions"
+          git config user.email "actions@github.com"
+
+          new_version="$(sed -n 's/^pkgver="\([^"]*\)"/\1/p' scrcpy.pacscript)"
+          git add scrcpy.pacscript .SRCINFO
+          git commit -m "update: bump scrcpy to ${new_version}"
+          git push
