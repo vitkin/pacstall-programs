@@ -4,8 +4,8 @@
 pkgname="betterbird-bin"
 # gives="betterbird"
 _appname="betterbird"
-pkgver="140.13.0esr"
-_build=bb25
+pkgver="153.6.0esr"
+_build=bb12
 pkgdesc="Fine-tuned version of Mozilla Thunderbird, Thunderbird on steroids, if you will"
 maintainer=("tranquil <tranquiltr0@proton.me>")
 arch=("x86_64")
@@ -19,7 +19,7 @@ source=(
 )
 
 sha256sums=(
-    "d346c0c6c4f8dcde204f97f2d780d685530b9163d864bccd5c149456394ba1c0"
+    "9d80b6b3425c97d93ceeabad3f2de0c722e0fd05531d8d2da3449586a855f41f"
     "bce809385dc48951ca6309776ed8fe5213ebbce301a790349172a799d8987151"
 )
 
