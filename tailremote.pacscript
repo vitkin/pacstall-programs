@@ -1,7 +1,7 @@
 pkgname="tailremote"
-pkgver="2.0.0"
+pkgver="2.0.0+kde1"
 pkgdesc="Zero-client remote desktop host for Wayland over Tailscale"
-url="https://github.com/LewisOrton/tailremote"
+url="https://github.com/vitkin/tailremote"
 arch=("amd64" "arm64")
 license=("AGPL-3.0-only")
 maintainer=("vitkin <vitkin@users.noreply.github.com>")
@@ -14,7 +14,7 @@ source=(
   "@${pkgname}~${pkgver}::${url}/archive/refs/tags/v${pkgver}.tar.gz"
 )
 sha256sums=(
-  "fe29401353a53066d7e5d33bd1292ae9fa4eea2f3bb4b3c8afba5063201da093"
+  "ea9b5e9b7da5f6a20401e890c400a28c852b8989aacbe71f9253308a42053c09"
 )
 
 makedepends=(
@@ -30,6 +30,7 @@ makedepends=(
   "libwayland-bin"
   "wayland-protocols"
   "libpipewire-0.3-dev"
+  "libsystemd-dev"
   "libcurl4-openssl-dev"
   "python3"
 )
@@ -38,6 +39,7 @@ depends=(
   "libc6>=2.43"
   "libwayland-client0"
   "libpipewire-0.3-0t64"
+  "libsystemd0"
   "libcurl4t64"
   "wl-clipboard"
   "libva2"
@@ -123,9 +125,11 @@ post_install() {
   echo
   echo "Check the detected encoder with: tailremote status"
   echo
-  echo "Note: upstream currently captures via Hyprland/wlroots protocols."
-  echo "KDE Plasma / GNOME capture is tracked upstream in issue #1, so the"
-  echo "host will report no displays until compositor portal support lands."
+  echo "This KDE build captures via the xdg-desktop-portal ScreenCast API:"
+  echo "the first viewer connection shows the Plasma screen-sharing dialog,"
+  echo "pick the screen to share there. Later connections reuse the saved"
+  echo "restore token and connect without prompting. Virtual (headless)"
+  echo "displays are not supported on KDE/portal sessions."
 }
 
 pre_remove() {

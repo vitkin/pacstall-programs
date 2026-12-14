@@ -1,12 +1,13 @@
 pkgbase = tailremote
-	pkgver = 2.0.0
+	pkgver = 2.0.0+kde1
 	pkgdesc = Zero-client remote desktop host for Wayland over Tailscale
-	url = https://github.com/LewisOrton/tailremote
+	url = https://github.com/vitkin/tailremote
 	arch = amd64
 	arch = arm64
 	depends = libc6>=2.43
 	depends = libwayland-client0
 	depends = libpipewire-0.3-0t64
+	depends = libsystemd0
 	depends = libcurl4t64
 	depends = wl-clipboard
 	depends = libva2
@@ -23,6 +24,7 @@ pkgbase = tailremote
 	makedepends = libwayland-bin
 	makedepends = wayland-protocols
 	makedepends = libpipewire-0.3-dev
+	makedepends = libsystemd-dev
 	makedepends = libcurl4-openssl-dev
 	makedepends = python3
 	optdepends = mesa-va-drivers: VA-API hardware encoding for AMD and Intel GPUs
@@ -36,7 +38,7 @@ pkgbase = tailremote
 	license = AGPL-3.0-only
 	maintainer = vitkin <vitkin@users.noreply.github.com>
 	repology = project: tailremote
-	source = @tailremote~2.0.0::https://github.com/LewisOrton/tailremote/archive/refs/tags/v2.0.0.tar.gz
-	sha256sums = fe29401353a53066d7e5d33bd1292ae9fa4eea2f3bb4b3c8afba5063201da093
+	source = @tailremote~2.0.0+kde1::https://github.com/vitkin/tailremote/archive/refs/tags/v2.0.0+kde1.tar.gz
+	sha256sums = ea9b5e9b7da5f6a20401e890c400a28c852b8989aacbe71f9253308a42053c09
 
 pkgname = tailremote

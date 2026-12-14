@@ -4,7 +4,7 @@ set -euo pipefail
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 PACSCRIPT="${SCRIPT_DIR}/tailremote.pacscript"
-REPO="LewisOrton/tailremote"
+REPO="vitkin/tailremote"
 
 usage() {
     printf 'Usage: %s [latest|VERSION]\n' "$(basename "$0")"
@@ -39,7 +39,7 @@ if [[ "${VERSION}" == "latest" ]]; then
     VERSION="${TAG#v}"
 fi
 
-if [[ ! "${VERSION}" =~ ^[0-9]+([.][0-9]+)*$ ]]; then
+if [[ ! "${VERSION}" =~ ^[0-9]+([.][0-9]+)*(\+kde[0-9]+)?$ ]]; then
     printf 'Error: Invalid TailRemote version: %s\n' "${VERSION}" >&2
     exit 2
 fi
