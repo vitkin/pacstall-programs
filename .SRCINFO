@@ -1,5 +1,5 @@
 pkgbase = tailremote
-	pkgver = 2.0.0+kde2
+	pkgver = 2.0.0+kde3
 	pkgdesc = Zero-client remote desktop host for Wayland over Tailscale
 	url = https://github.com/vitkin/tailremote
 	arch = amd64
@@ -7,6 +7,7 @@ pkgbase = tailremote
 	depends = libc6>=2.43
 	depends = libwayland-client0
 	depends = libpipewire-0.3-0t64
+	depends = libei1
 	depends = libsystemd0
 	depends = libcurl4t64
 	depends = wl-clipboard
@@ -24,6 +25,7 @@ pkgbase = tailremote
 	makedepends = libwayland-bin
 	makedepends = wayland-protocols
 	makedepends = libpipewire-0.3-dev
+	makedepends = libei-dev
 	makedepends = libsystemd-dev
 	makedepends = libcurl4-openssl-dev
 	makedepends = python3
@@ -38,7 +40,7 @@ pkgbase = tailremote
 	license = AGPL-3.0-only
 	maintainer = vitkin <vitkin@users.noreply.github.com>
 	repology = project: tailremote
-	source = @tailremote~2.0.0+kde2::https://github.com/vitkin/tailremote/archive/refs/tags/v2.0.0+kde2.tar.gz
-	sha256sums = dcecb7344898d3eef66bd300f7a37d80e14b7414933bcde5ecd9434d901a286d
+	source = @tailremote~2.0.0+kde3::https://github.com/vitkin/tailremote/archive/refs/tags/v2.0.0+kde3.tar.gz
+	sha256sums = 792a136ee43672f463cf2d25dc16fa7663e313072659f7e24df1a84f45c1d502
 
 pkgname = tailremote

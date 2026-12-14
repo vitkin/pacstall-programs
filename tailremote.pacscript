@@ -1,5 +1,5 @@
 pkgname="tailremote"
-pkgver="2.0.0+kde2"
+pkgver="2.0.0+kde3"
 pkgdesc="Zero-client remote desktop host for Wayland over Tailscale"
 url="https://github.com/vitkin/tailremote"
 arch=("amd64" "arm64")
@@ -14,7 +14,7 @@ source=(
   "@${pkgname}~${pkgver}::${url}/archive/refs/tags/v${pkgver}.tar.gz"
 )
 sha256sums=(
-  "dcecb7344898d3eef66bd300f7a37d80e14b7414933bcde5ecd9434d901a286d"
+  "792a136ee43672f463cf2d25dc16fa7663e313072659f7e24df1a84f45c1d502"
 )
 
 makedepends=(
@@ -30,6 +30,7 @@ makedepends=(
   "libwayland-bin"
   "wayland-protocols"
   "libpipewire-0.3-dev"
+  "libei-dev"
   "libsystemd-dev"
   "libcurl4-openssl-dev"
   "python3"
@@ -39,6 +40,7 @@ depends=(
   "libc6>=2.43"
   "libwayland-client0"
   "libpipewire-0.3-0t64"
+  "libei1"
   "libsystemd0"
   "libcurl4t64"
   "wl-clipboard"
