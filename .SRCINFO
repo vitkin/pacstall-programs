@@ -1,5 +1,5 @@
 pkgbase = tailremote
-	pkgver = 2.1.0+kde5
+	pkgver = 2.1.0+kde6
 	pkgdesc = Zero-client remote desktop host for Wayland over Tailscale
 	url = https://github.com/vitkin/tailremote
 	arch = amd64
@@ -40,7 +40,7 @@ pkgbase = tailremote
 	license = AGPL-3.0-only
 	maintainer = vitkin <vitkin@users.noreply.github.com>
 	repology = project: tailremote
-	source = @tailremote~2.1.0+kde5::https://github.com/vitkin/tailremote/archive/refs/tags/v2.1.0+kde5.tar.gz
-	sha256sums = dd5efa1c1bf34ffe1661adb507104bc61180e84e9216d994a1a73e299474f0da
+	source = @tailremote~2.1.0+kde6::https://github.com/vitkin/tailremote/archive/refs/tags/v2.1.0+kde6.tar.gz
+	sha256sums = 5b5a64f049280c900582906bf55eb5de3055e320520c9e3e562e93de618fecb9
 
 pkgname = tailremote
