@@ -1,5 +1,5 @@
 pkgname="tailremote"
-pkgver="2.1.0+kde4"
+pkgver="2.1.0+kde5"
 pkgdesc="Zero-client remote desktop host for Wayland over Tailscale"
 url="https://github.com/vitkin/tailremote"
 arch=("amd64" "arm64")
@@ -14,7 +14,7 @@ source=(
   "@${pkgname}~${pkgver}::${url}/archive/refs/tags/v${pkgver}.tar.gz"
 )
 sha256sums=(
-  "502e692fa0043b6e3b480d7027b6fd1b2dc483adc08e8ad09c2ae9b85d0eb485"
+  "dd5efa1c1bf34ffe1661adb507104bc61180e84e9216d994a1a73e299474f0da"
 )
 
 makedepends=(
@@ -130,8 +130,8 @@ post_install() {
   echo "This KDE build captures via the xdg-desktop-portal ScreenCast API:"
   echo "the first viewer connection shows the Plasma screen-sharing dialog,"
   echo "pick the screen to share there. Later connections reuse the saved"
-  echo "restore token and connect without prompting. Virtual (headless)"
-  echo "displays are not supported on KDE/portal sessions."
+  echo "restore token and connect without prompting. Virtual displays use a"
+  echo "long-lived portal VIRTUAL session (fixed 1920x1080 by KWin)."
 }
 
 pre_remove() {
