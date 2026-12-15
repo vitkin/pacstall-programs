@@ -1,5 +1,5 @@
 pkgname="tailremote"
-pkgver="2.0.0+kde6"
+pkgver="2.0.0+kde7"
 pkgdesc="Zero-client remote desktop host for Wayland over Tailscale"
 url="https://github.com/vitkin/tailremote"
 arch=("amd64" "arm64")
@@ -14,7 +14,7 @@ source=(
   "@${pkgname}~${pkgver}::${url}/archive/refs/tags/v${pkgver}.tar.gz"
 )
 sha256sums=(
-  "ae4d7e2c46f5844b79ade39c84a3eec6167b51d61d3c5990ad3ba19e612fe524"
+  "767d93b268063e18c5dd6775d246576483873c92bfb79d53f3cc7eedde2eeccf"
 )
 
 makedepends=(
