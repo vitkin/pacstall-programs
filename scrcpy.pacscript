@@ -1,5 +1,5 @@
 pkgname="scrcpy"
-pkgver="5.1"
+pkgver="5.2"
 pkgdesc="Display and control your Android device"
 repology=("project: ${pkgname}")
 url='https://github.com/Genymobile/scrcpy'
@@ -12,8 +12,8 @@ source=(
   "${pkgname}-server::https://github.com/Genymobile/${pkgname}/releases/download/v${pkgver}/${pkgname}-server-v${pkgver}"
 )
 sha256sums=(
-  "af919613f5676cd5310e5b0a4a9bbf58f8f34dd35ff34f00d3ba5f2d93958763"
-  "7adb82c9634e015df3b34d7eef44a2a0fde4cd2a5d302a886e438e47f15c1739"
+  "c920f5d70b2eec242cf8f227e68ad01a8e75e2e7328ee579940d937986f2ff34"
+  "24c077cb675b72adfa759e9d46a561585201a999fba172e196de85c71aae7e56"
 )
 
 prepare() {
