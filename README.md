@@ -49,18 +49,20 @@ shipped in Ubuntu 26.04. Older Ubuntu releases cannot install this build.
 
 ## KDE Plasma and GNOME
 
-The upstream host was originally written for Hyprland/Omarchy. This recipe makes
-it usable from a KDE Plasma or GNOME Wayland session by:
+The upstream host was originally written for Hyprland/Omarchy. On KDE Plasma
+and GNOME Wayland the fork release packaged here uses xdg-desktop-portal for
+screen capture and RemoteDesktop/libei input; on KDE Plasma the capture and
+input sessions are split so the selected display is honored. The first
+connection per display shows the compositor's screen-sharing dialog; later
+connections reuse the saved restore token. Portal virtual displays are
+supported as well.
 
-* patching the systemd unit to use `graphical-session.target` instead of the
+This recipe also:
+
+* patches the systemd unit to use `graphical-session.target` instead of the
   Hyprland-only `hyprland-session.target`, so it starts with Plasma or GNOME;
-* suggesting `xdg-desktop-portal-kde` (or the GNOME portal) and the VA-API
+* suggests `xdg-desktop-portal-kde` (or the GNOME portal) and the VA-API
   drivers, which Ubuntu does not install by default.
-
-Screen capture still uses the Hyprland/wlroots protocols. On KDE Plasma and
-GNOME the host starts and serves the viewer, but reports no displays until
-compositor portal capture lands upstream. Track that work in
-[tailremote#1](https://github.com/LewisOrton/tailremote/issues/1).
 
 ## Tailscale setup
 
